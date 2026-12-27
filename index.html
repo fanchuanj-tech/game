@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的游戏合集</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      min-height: 100vh;
+    }
+    header {
+      text-align: center;
+      padding: 48px 16px 24px;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      background: linear-gradient(90deg, #38bdf8, #a78bfa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header p { color: #94a3b8; margin-top: 8px; }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    .game-card {
+      background: #1e293b;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #334155;
+      transition: transform .2s, box-shadow .2s;
+      display: flex;
+      flex-direction: column;
+    }
+    .game-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(56,189,248,.15);
+      border-color: #38bdf8;
+    }
+    .game-thumb {
+      height: 160px;
+      background: linear-gradient(135deg, #1e3a5f, #312e81);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+    }
+    .game-info {
+      padding: 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .game-info h2 { font-size: 1.2rem; margin-bottom: 6px; }
+    .game-info p { color: #94a3b8; font-size: .9rem; flex: 1; }
+    .game-info a {
+      margin-top: 14px;
+      display: inline-block;
+      text-align: center;
+      padding: 10px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      color: #0f172a;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity .2s;
+    }
+    .game-info a:hover { opacity: .85; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 我的游戏合集</h1>
+    <p>点击卡片开始游戏</p>
+  </header>
+
+  <main class="games-grid">
+    <!-- Mable -->
+    <div class="game-card">
+      <div class="game-thumb">🔮</div>
+      <div class="game-info">
+        <h2>Mable</h2>
+        <p>弹珠/迷宫类小游戏，点击进入体验。</p>
+        <a href="https://fanchuanj-tech.github.io/mable/" target="_blank" rel="noopener">开始游戏 →</a>
+      </div>
+    </div>
+
+    <!-- Morbl -->
+    <div class="game-card">
+      <div class="game-thumb">🌀</div>
+      <div class="game-info">
+        <h2>Morbl</h2>
+        <p>点击进入 Morbl 游戏页面。</p>
+        <a href="https://fanchuanj-tech.github.io/morbl/" target="_blank" rel="noopener">开始游戏 →</a>
+      </div>
+    </div>
+
+    <!-- Ship -->
+    <div class="game-card">
+      <div class="game-thumb">🚀</div>
+      <div class="game-info">
+        <h2>Ship</h2>
+        <p>飞船主题小游戏，点击进入体验。</p>
+        <a href="https://fanchuanj-tech.github.io/ship/" target="_blank" rel="noopener">开始游戏 →</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
